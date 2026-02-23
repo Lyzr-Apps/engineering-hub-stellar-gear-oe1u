@@ -1,0 +1,34 @@
+{
+  "agent_name": "Internal Document Retrieval Agent",
+  "agent_id": "699c25dd5d6c76d4d2b85b7c",
+  "description": "Searches the vector-indexed internal PDF knowledge base (English + French GIS documents) using the structured query, returns document name, page number, and relevant snippet with confidence score",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "results": [
+      {
+        "document_name": "string",
+        "page_number": "number",
+        "snippet": "string",
+        "confidence_score": "number"
+      }
+    ],
+    "total_results": "number",
+    "search_summary": "string",
+    "language": "string"
+  },
+  "example_response": {
+    "results": [
+      {
+        "document_name": "GIS_Technical_Spec_v2.pdf",
+        "page_number": 42,
+        "snippet": "The sliding contact resistance for copper-based contacts in 145kV GIS applications must not exceed 10 micro-ohms under rated current conditions.",
+        "confidence_score": 92
+      }
+    ],
+    "total_results": 1,
+    "search_summary": "Found 1 relevant document matching the query parameters for sliding contact resistance specifications.",
+    "language": "en"
+  }
+}

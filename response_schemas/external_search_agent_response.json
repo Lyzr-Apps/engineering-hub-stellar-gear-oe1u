@@ -1,0 +1,34 @@
+{
+  "agent_name": "External Search Agent",
+  "agent_id": "699c25dd9ef4bbe4b429a51b",
+  "description": "Searches the public web for relevant engineering standards, references, and technical data; returns structured results with source citations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "results": [
+      {
+        "title": "string",
+        "url": "string",
+        "excerpt": "string",
+        "source_type": "string"
+      }
+    ],
+    "total_results": "number",
+    "search_summary": "string",
+    "language": "string"
+  },
+  "example_response": {
+    "results": [
+      {
+        "title": "IEC 62271-203: High-voltage switchgear and controlgear - Gas-insulated metal-enclosed switchgear",
+        "url": "https://webstore.iec.ch/publication/6731",
+        "excerpt": "This standard specifies requirements for gas-insulated metal-enclosed switchgear for rated voltages above 52 kV, including design, testing, and performance criteria.",
+        "source_type": "standard"
+      }
+    ],
+    "total_results": 1,
+    "search_summary": "Found 1 relevant IEC standard for GIS specifications.",
+    "language": "en"
+  }
+}

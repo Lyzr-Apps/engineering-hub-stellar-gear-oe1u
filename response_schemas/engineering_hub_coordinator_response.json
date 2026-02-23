@@ -1,0 +1,72 @@
+{
+  "agent_name": "Engineering Hub Coordinator",
+  "agent_id": "699c25f790e0b7e238664ca4",
+  "description": "Coordinates the full retrieval workflow: routes user query to refinement agent, dispatches structured query to retrieval and web search agents, aggregates results into a unified structured response in the user's language (EN/FR)",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_type": "string",
+    "language": "string",
+    "answer_summary": "string",
+    "clarification_questions": [
+      {
+        "question": "string",
+        "options": [
+          "string"
+        ]
+      }
+    ],
+    "internal_documents": [
+      {
+        "document_name": "string",
+        "page_number": "number",
+        "snippet": "string",
+        "confidence_score": "number"
+      }
+    ],
+    "external_references": [
+      {
+        "title": "string",
+        "url": "string",
+        "excerpt": "string",
+        "source_type": "string"
+      }
+    ],
+    "follow_up_suggestions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "response_type": "Either 'clarification' or 'results'",
+    "language": "'en' or 'fr'",
+    "answer_summary": "Direct answer synthesizing all findings",
+    "clarification_questions": [
+      {
+        "question": "sample string",
+        "options": [
+          "sample string"
+        ]
+      }
+    ],
+    "internal_documents": [
+      {
+        "document_name": "sample string",
+        "page_number": 0,
+        "snippet": "sample string",
+        "confidence_score": 0
+      }
+    ],
+    "external_references": [
+      {
+        "title": "sample string",
+        "url": "sample string",
+        "excerpt": "sample string",
+        "source_type": "sample string"
+      }
+    ],
+    "follow_up_suggestions": [
+      "sample string"
+    ]
+  }
+}

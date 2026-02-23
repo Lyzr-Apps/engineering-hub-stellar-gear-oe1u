@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Engineering Hub Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "699c25f790e0b7e238664ca4"
+    },
+    {
+      "id": "refinement_agent",
+      "type": "Agent",
+      "label": "Query Refinement Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c25dd90e0b7e238664ca0"
+    },
+    {
+      "id": "retrieval_agent",
+      "type": "Agent",
+      "label": "Internal Document Retrieval Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c25dd5d6c76d4d2b85b7c"
+    },
+    {
+      "id": "search_agent",
+      "type": "Agent",
+      "label": "External Search Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c25dd9ef4bbe4b429a51b"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Aggregated Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "refinement_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "retrieval_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "search_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "output_node"
+    }
+  ]
+}

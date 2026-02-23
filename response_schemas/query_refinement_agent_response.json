@@ -1,0 +1,50 @@
+{
+  "agent_name": "Query Refinement Agent",
+  "agent_id": "699c25dd90e0b7e238664ca0",
+  "description": "Detects underspecified engineering queries, generates structured clarification questions (component, parameter, contact function, electrical duty, base material), and constructs a structured query object from user answers",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "language": "string",
+    "clarification_questions": [
+      {
+        "question": "string",
+        "options": ["string"]
+      }
+    ],
+    "structured_query": {
+      "original_query": "string",
+      "component": "string",
+      "parameter": "string",
+      "contact_function": "string",
+      "electrical_duty": "string",
+      "base_material": "string",
+      "voltage_class": "string",
+      "keywords": ["string"]
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "status": "needs_refinement",
+    "language": "en",
+    "clarification_questions": [
+      {
+        "question": "Which component type are you inquiring about?",
+        "options": ["Circuit Breaker", "Disconnector", "Earthing Switch", "Busbar"]
+      }
+    ],
+    "structured_query": {
+      "original_query": "",
+      "component": "",
+      "parameter": "",
+      "contact_function": "",
+      "electrical_duty": "",
+      "base_material": "",
+      "voltage_class": "",
+      "keywords": []
+    },
+    "summary": "Query is underspecified - requesting clarification on component type"
+  }
+}

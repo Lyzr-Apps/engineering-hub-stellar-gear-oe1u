@@ -1,0 +1,53 @@
+{
+  "project": "Engineering Hub - GE Vernova R&D (GIS Team)",
+  "pattern": "manager-subagent",
+  "manager_agent_id": "699c25f790e0b7e238664ca4",
+  "agent_ids": {
+    "engineering_hub_coordinator": "699c25f790e0b7e238664ca4",
+    "query_refinement_agent": "699c25dd90e0b7e238664ca0",
+    "internal_document_retrieval_agent": "699c25dd5d6c76d4d2b85b7c",
+    "external_search_agent": "699c25dd9ef4bbe4b429a51b"
+  },
+  "rag_ids": {
+    "gis_engineering_documents": "699c25afe9e49857cb77da5e"
+  },
+  "rag_name": "gisengineeringdocumentsvuie",
+  "agents": [
+    {
+      "name": "Engineering Hub Coordinator",
+      "agent_id": "699c25f790e0b7e238664ca4",
+      "role": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "699c25dd90e0b7e238664ca0",
+        "699c25dd5d6c76d4d2b85b7c",
+        "699c25dd9ef4bbe4b429a51b"
+      ]
+    },
+    {
+      "name": "Query Refinement Agent",
+      "agent_id": "699c25dd90e0b7e238664ca0",
+      "role": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "Internal Document Retrieval Agent",
+      "agent_id": "699c25dd5d6c76d4d2b85b7c",
+      "role": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_knowledge_base": true,
+      "rag_id": "699c25afe9e49857cb77da5e",
+      "rag_name": "gisengineeringdocumentsvuie"
+    },
+    {
+      "name": "External Search Agent",
+      "agent_id": "699c25dd9ef4bbe4b429a51b",
+      "role": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    }
+  ]
+}
